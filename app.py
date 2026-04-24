@@ -67,6 +67,7 @@ examples_list = list(examples.values())[1:]
 
 # Header
 st.title("🩺 Breast Cancer Detection Using Machine Learning")
+st.info("ℹ️ These inputs are derived from medical imaging and lab analysis systems.")
 st.markdown(
     "This intelligent system predicts whether a breast tumor is **Benign** or **Malignant** "
     "based on clinical diagnostic features."
